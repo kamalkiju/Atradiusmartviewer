@@ -1,0 +1,39 @@
+BRAEFORGE LIMITED - Complete Data Block Analysis for PDF Preview
+
+TOTAL ENRICHED FIELDS COUNT: 73 green highlighted fields
+
+DATA BLOCKS BREAKDOWN:
+
+1. Company Identification - 7 fields (0 enriched)
+2. Facilities - 6 fields (0 enriched)
+3. Economic Activities - 7 fields (1 enriched)
+   - "description" field is green highlighted
+4. Share Capital - 4 fields (0 enriched)
+5. Banks - 1 field (0 enriched)
+6. Parent Company - 10 fields (3 enriched)
+   - "Company Type" - green
+   - "Company Status" - green
+   - "Insight" - green
+7. Employees - 2 fields (1 enriched)
+   - "current.year" - green
+8. Historic Employees - 7 fields (6 enriched)
+   - Multiple year and totalEmployees fields are green
+9. Bankruptcies - 9 fields (5 enriched)
+   - "First Court Filing Date" - green
+   - "First Court Case Number" - green
+   - "Second Court Filing Date" - green
+   - "Second Court Case Number" - green
+   - "Legal Representative" - green
+10. BankrupciesAsCreditor - 10 fields (2 enriched)
+    - "defendantRegistrationNumber" (first occurrence) - green
+    - "defendantRegistrationNumber" (second occurrence) - green
+11. Mortgages - 2 fields (0 enriched)
+12. Mortgage Details - 290+ fields (0 enriched)
+13. Board Composition - 77 fields (56 enriched)
+    - Multiple Present Appointments, Previous Appointments, Dissolved Appointments, Disqualified, Disqualification Exception, Occupation fields - green
+14. Additional Data (Company History) - 90+ fields (0 enriched)
+15. Identification Number - 8 fields (0 enriched)
+16. Legal Form - 3 fields (0 enriched)
+
+TOTAL ESTIMATED FIELDS: 530+ fields
+TOTAL ENRICHED FIELDS: 73+ fields
